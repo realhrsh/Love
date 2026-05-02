@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Shivangi ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ff6f91, #ffc0cb);
+      color: white;
+    }
+
+    h1 {
+      font-size: 55px;
+      margin-top: 80px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h2 {
+      font-size: 35px;
+      margin-top: 20px;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    .heart {
+      font-size: 60px;
+      margin-top: 30px;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    img {
+      margin-top: 30px;
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      animation: fadeIn 4s ease-in-out;
+    }
+
+    p {
+      font-size: 22px;
+      margin: 30px 20px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.6;
+      animation: fadeIn 5s ease-in-out;
+    }
+
+    @keyframes heartbeat {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>Shivangi ❤️</h1>
+  <h2>My Love, I Love You 💕</h2>
+
+  <div class="heart">💖</div>
+
+  <!-- REPLACE THIS IMAGE LINK WITH HER PHOTO -->
+  <img src="https://via.placeholder.com/250" alt="Shivangi">
+
+  <p>
+    I don’t know if I say this enough…  
+    but you genuinely mean a lot to me.  
+    Every moment with you feels different,  
+    and I wouldn’t trade it for anything ❤️
+  </p>
+
+</body>
+</html>
